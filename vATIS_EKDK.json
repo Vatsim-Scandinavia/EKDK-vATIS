@@ -2,7 +2,7 @@
   "name": "EKDK",
   "id": "b88713b8-59ea-40cc-8e3d-1bd6e942b6c5",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKDK.json",
-  "updateSerial": 2026110804,
+  "updateSerial": 2026112001,
   "stations": [
     {
       "id": "d97dd234-2106-4a40-b78d-7e6cc812231b",
@@ -7572,13 +7572,13 @@
       "patterns": [],
       "airportConditionDefinitions": [
         {
-          "text": "6, 6, 6,\r\nALL PARTS DRY PAUSE",
+          "text": "6, 6, 6,\r\nALL PARTS 100PERCENT DRY PAUSE",
           "ordinal": 1,
           "weatherCondition": "weather EXCLUDES SHRA AND weather EXCLUDES RA AND weather EXCLUDES DZ AND weather EXCLUDES FZDZ AND weather EXCLUDES FZRA AND weather EXCLUDES TSRA AND weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN and recentweather EXCLUDES TSRA and recentweather EXCLUDES RA and recentweather EXCLUDES SHRA and recentweather EXCLUDES FZRA and recentweather EXCLUDES DZ and recentweather EXCLUDES FZDZ and recentweather EXCLUDES SN and recentweather EXCLUDES SHSN and recentweather EXCLUDES BLSN and tempoweather EXCLUDES TSRA and tempoweather EXCLUDES RA and tempoweather EXCLUDES SHRA and tempoweather EXCLUDES FZRA and tempoweather EXCLUDES DZ and tempoweather EXCLUDES FZDZ and tempoweather EXCLUDES SN and tempoweather EXCLUDES SHSN and tempoweather EXCLUDES BLSN",
           "enabled": true
         },
         {
-          "text": "5, 5, 5,\r\nALL PARTS WET PAUSE",
+          "text": "5, 5, 5,\r\nALL PARTS 100PERCENT WET PAUSE",
           "ordinal": 2,
           "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
           "enabled": true
@@ -10109,13 +10109,13 @@
       "patterns": [],
       "airportConditionDefinitions": [
         {
-          "text": "6, 6, 6,\r\nALL PARTS DRY PAUSE",
+          "text": "6, 6, 6,\r\nALL PARTS 100PERCENT DRY PAUSE",
           "ordinal": 1,
           "weatherCondition": "weather EXCLUDES SHRA AND weather EXCLUDES RA AND weather EXCLUDES DZ AND weather EXCLUDES FZDZ AND weather EXCLUDES FZRA AND weather EXCLUDES TSRA AND weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN and recentweather EXCLUDES TSRA and recentweather EXCLUDES RA and recentweather EXCLUDES SHRA and recentweather EXCLUDES FZRA and recentweather EXCLUDES DZ and recentweather EXCLUDES FZDZ and recentweather EXCLUDES SN and recentweather EXCLUDES SHSN and recentweather EXCLUDES BLSN and tempoweather EXCLUDES TSRA and tempoweather EXCLUDES RA and tempoweather EXCLUDES SHRA and tempoweather EXCLUDES FZRA and tempoweather EXCLUDES DZ and tempoweather EXCLUDES FZDZ and tempoweather EXCLUDES SN and tempoweather EXCLUDES SHSN and tempoweather EXCLUDES BLSN",
           "enabled": true
         },
         {
-          "text": "5, 5, 5,\r\nALL PARTS WET PAUSE",
+          "text": "5, 5, 5,\r\nALL PARTS 100PERCENT WET PAUSE",
           "ordinal": 2,
           "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
           "enabled": true
