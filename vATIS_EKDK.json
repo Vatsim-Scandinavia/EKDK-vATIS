@@ -2,7 +2,7 @@
   "name": "EKDK",
   "id": "b88713b8-59ea-40cc-8e3d-1bd6e942b6c5",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKDK.json",
-  "updateSerial": 2026112001,
+  "updateSerial": 2026112101,
   "stations": [
     {
       "id": "d97dd234-2106-4a40-b78d-7e6cc812231b",
@@ -2315,7 +2315,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 150
       },
       "presets": [
@@ -4850,7 +4850,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 160
       },
       "presets": [
@@ -7399,7 +7399,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 150
       },
       "presets": [
@@ -9931,7 +9931,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 150
       },
       "presets": [
@@ -12481,7 +12481,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 160
       },
       "presets": [
@@ -15115,7 +15115,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 160
       },
       "presets": [
@@ -17749,7 +17749,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 170
       },
       "presets": [
@@ -20360,7 +20360,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 160
       },
       "presets": [
@@ -22894,7 +22894,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "US Male",
+        "voice": "American Male (Nathan)",
         "speechRate": 160
       },
       "presets": [
