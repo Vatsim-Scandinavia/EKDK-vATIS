@@ -2,7 +2,7 @@
   "name": "EKCH",
   "id": "7119edbb-55b3-4feb-af26-0b93ec59a470",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKCH.json",
-  "updateSerial": 2026112101,
+  "updateSerial": 2026120301,
   "stations": [
     {
       "id": "ea844f5a-465b-4b4c-8c6b-9334cd537930",
@@ -2317,7 +2317,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "American Male (Nathan)",
+        "voice": "US Male",
         "speechRate": 160
       },
       "presets": [
@@ -4946,7 +4946,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "American Male (Nathan)",
+        "voice": "US Male",
         "speechRate": 170
       },
       "presets": [
@@ -7551,7 +7551,7 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "American Male (Nathan)",
+        "voice": "US Male",
         "speechRate": 160
       },
       "presets": [
