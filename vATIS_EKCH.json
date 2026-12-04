@@ -2,7 +2,7 @@
   "name": "EKCH",
   "id": "7119edbb-55b3-4feb-af26-0b93ec59a470",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKCH.json",
-  "updateSerial": 2026120301,
+  "updateSerial": 2026120401,
   "stations": [
     {
       "id": "ea844f5a-465b-4b4c-8c6b-9334cd537930",
@@ -2576,7 +2576,7 @@
         {
           "text": "5, 5, 5,\r\nALL PARTS 100PERCENT WET PAUSE",
           "ordinal": 2,
-          "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
+          "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA OR weather INCLUDES BR OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR recentweather INCLUDES BR OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ OR tempoweather INCLUDES BR) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
           "enabled": true
         },
         {
@@ -5193,7 +5193,7 @@
         {
           "text": "5, 5, 5,\r\nALL PARTS 100PERCENT WET PAUSE",
           "ordinal": 2,
-          "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
+          "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES BR OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR recentweather INCLUDES BR OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ OR tempoweather INCLUDES BR) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
           "enabled": true
         },
         {
@@ -7809,7 +7809,7 @@
         {
           "text": "5, 5, 5,\r\nALL PARTS 100PERCENT WET PAUSE",
           "ordinal": 2,
-          "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
+          "weatherCondition": "(weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES BR OR weather INCLUDES TSRA OR recentweather INCLUDES TSRA OR recentweather INCLUDES RA OR recentweather INCLUDES SHRA OR recentweather INCLUDES DZ OR recentweather INCLUDES BR OR tempoweather INCLUDES TSRA OR tempoweather INCLUDES RA OR tempoweather INCLUDES SHRA OR tempoweather INCLUDES DZ OR tempoweather INCLUDES BR) AND (weather EXCLUDES SN AND weather EXCLUDES SHSN AND weather EXCLUDES BLSN) AND (recentweather EXCLUDES SN AND recentweather EXCLUDES SHSN AND recentweather EXCLUDES BLSN) AND (tempoweather EXCLUDES SN AND tempoweather EXCLUDES SHSN AND tempoweather EXCLUDES BLSN)",
           "enabled": true
         },
         {
