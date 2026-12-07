@@ -2,7 +2,7 @@
   "name": "EKCH",
   "id": "7119edbb-55b3-4feb-af26-0b93ec59a470",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKCH.json",
-  "updateSerial": 2026120402,
+  "updateSerial": 2026120701,
   "stations": [
     {
       "id": "ea844f5a-465b-4b4c-8c6b-9334cd537930",
@@ -2605,7 +2605,7 @@
         {
           "text": "LOW VISIBILITY PROCEDURES IN OPERATION PAUSE",
           "ordinal": 7,
-          "weatherCondition": "visibility <= 1000m OR tempovisibility <= 1000m OR rvr <= 1000m OR ceiling <= 300ft OR tempoceiling <= 300ft",
+          "weatherCondition": "visibility <= 1000m OR tempovisibility <= 1000m OR rvr <= 1000m OR ceiling < 300ft OR tempoceiling < 300ft",
           "enabled": true
         }
       ],
@@ -5222,7 +5222,7 @@
         {
           "text": "LOW VISIBILITY PROCEDURES IN OPERATION PAUSE",
           "ordinal": 7,
-          "weatherCondition": "visibility <= 1000m OR tempovisibility <= 1000m OR rvr <= 1000m OR ceiling <= 300ft OR tempoceiling <= 300ft",
+          "weatherCondition": "visibility <= 1000m OR tempovisibility <= 1000m OR rvr <= 1000m OR ceiling < 300ft OR tempoceiling < 300ft",
           "enabled": true
         }
       ],
@@ -7838,19 +7838,19 @@
         {
           "text": "LOW VISIBILITY PROCEDURES IN OPERATION PAUSE",
           "ordinal": 7,
-          "weatherCondition": "visibility <= 1000m OR tempovisibility <= 1000m OR rvr <= 1000m OR ceiling <= 300ft OR tempoceiling <= 300ft",
+          "weatherCondition": "visibility <= 1000m OR tempovisibility <= 1000m OR rvr <= 1000m OR ceiling < 300ft OR tempoceiling < 300ft",
           "enabled": true
         },
         {
           "text": "AT FIRST CONTACT WITH APPROACH, STATE IF REQ CAT 2 PAUSE",
           "ordinal": 8,
-          "weatherCondition": "(rvr <= 1000m AND rvr > 400m) OR (ceiling <= 300ft AND ceiling > 200ft)",
+          "weatherCondition": "(rvr <= 1000m AND rvr > 400m) OR (ceiling < 300ft AND ceiling > 200ft) OR (tempoceiling < 300ft AND tempoceiling > 200ft)",
           "enabled": true
         },
         {
           "text": "AT FIRST CONTACT WITH APPROACH, STATE IF REQ CAT 3 PAUSE",
           "ordinal": 9,
-          "weatherCondition": "rvr <= 400m OR ceiling <= 200ft",
+          "weatherCondition": "rvr <= 400m OR ceiling <= 200ft OR tempoceiling <= 200ft",
           "enabled": true
         }
       ],
