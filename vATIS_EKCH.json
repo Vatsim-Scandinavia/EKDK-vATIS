@@ -2,7 +2,7 @@
   "name": "EKCH",
   "id": "7119edbb-55b3-4feb-af26-0b93ec59a470",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKCH.json",
-  "updateSerial": 2026121601,
+  "updateSerial": 2026121602,
   "stations": [
     {
       "id": "ea844f5a-465b-4b4c-8c6b-9334cd537930",
@@ -154,7 +154,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
@@ -184,7 +184,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -2785,7 +2785,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
@@ -2815,7 +2815,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -5390,7 +5390,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
@@ -5420,7 +5420,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },

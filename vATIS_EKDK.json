@@ -2,7 +2,7 @@
   "name": "EKDK",
   "id": "b88713b8-59ea-40cc-8e3d-1bd6e942b6c5",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKDK.json",
-  "updateSerial": 2026121601,
+  "updateSerial": 2026121602,
   "stations": [
     {
       "id": "d97dd234-2106-4a40-b78d-7e6cc812231b",
@@ -154,7 +154,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "ten kilometers"
             }
           ],
@@ -2689,7 +2689,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "one zero kilometers"
             }
           ],
@@ -5236,7 +5236,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "ten kilometers"
             }
           ],
@@ -7770,7 +7770,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "ten kilometers"
             }
           ],
@@ -10320,7 +10320,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
@@ -12952,7 +12952,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
@@ -15588,7 +15588,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
@@ -18199,7 +18199,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "ten kilometers"
             }
           ],
@@ -20733,7 +20733,7 @@
             },
             {
               "fromMeters": 9999,
-              "text": "10K",
+              "text": "10KM",
               "voice": "10 kilometers"
             }
           ],
