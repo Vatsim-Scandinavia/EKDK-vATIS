@@ -2,7 +2,7 @@
   "name": "EKDK",
   "id": "b88713b8-59ea-40cc-8e3d-1bd6e942b6c5",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKDK.json",
-  "updateSerial": 2026120701,
+  "updateSerial": 2026121601,
   "stations": [
     {
       "id": "d97dd234-2106-4a40-b78d-7e6cc812231b",
@@ -144,12 +144,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -184,7 +184,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -1975,19 +1975,19 @@
           "types": {
             "FEW": {
               "text": "FEW {convective} {altitude}FT ",
-              "voice": "few {convective}, {altitude},"
+              "voice": "few {convective}, {altitude} feet,"
             },
             "SCT": {
               "text": "SCT {convective} {altitude}FT ",
-              "voice": "scattered {convective}, {altitude},"
+              "voice": "scattered {convective}, {altitude} feet,"
             },
             "BKN": {
               "text": "BKN {convective} {altitude}FT ",
-              "voice": "broken {convective}, {altitude},"
+              "voice": "broken {convective}, {altitude} feet,"
             },
             "OVC": {
               "text": "OVC {convective} {altitude}FT ",
-              "voice": "overcast {convective}, {altitude},"
+              "voice": "overcast {convective}, {altitude} feet,"
             },
             "VV": {
               "text": "VV {altitude} FT ",
@@ -2679,12 +2679,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -2719,7 +2719,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -5226,12 +5226,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -5266,7 +5266,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -7760,12 +7760,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -7800,7 +7800,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -10310,12 +10310,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -10350,7 +10350,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -12141,23 +12141,23 @@
           "types": {
             "FEW": {
               "text": "FEW {convective} {altitude}FT ",
-              "voice": "few {convective}, {altitude},"
+              "voice": "few {convective}, {altitude} feet,"
             },
             "SCT": {
               "text": "SCT {convective} {altitude}FT ",
-              "voice": "scattered {convective}, {altitude},"
+              "voice": "scattered {convective}, {altitude} feet,"
             },
             "BKN": {
               "text": "BKN {convective} {altitude}FT ",
-              "voice": "broken {convective}, {altitude},"
+              "voice": "broken {convective}, {altitude} feet,"
             },
             "OVC": {
               "text": "OVC {convective} {altitude}FT ",
-              "voice": "overcast {convective}, {altitude},"
+              "voice": "overcast {convective}, {altitude} feet,"
             },
             "VV": {
               "text": "VV {altitude} FT ",
-              "voice": "vertical visibility, {altitude}"
+              "voice": "vertical visibility, {altitude} feet"
             },
             "NSC": {
               "text": "NSC",
@@ -12779,7 +12779,7 @@
         {
           "text": "AT FIRST CONTACT WITH APPROACH, STATE IF REQ CAT 2 PAUSE",
           "ordinal": 8,
-          "weatherCondition": "(rvr <= 1000m AND rvr > 400m) OR (ceiling < 300ft AND ceiling > 200ft) OR (tempoceiling < 300ft AND tempoceiling > 200ft)",
+          "weatherCondition": "((rvr <= 1000m AND rvr > 400m) OR (ceiling < 300ft AND ceiling > 200ft) OR (tempoceiling < 300ft AND tempoceiling > 200ft)) AND NOT (rvr <= 400m OR ceiling <= 200ft OR tempoceiling <= 200ft)",
           "enabled": true
         },
         {
@@ -12942,12 +12942,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -12982,7 +12982,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -14773,23 +14773,23 @@
           "types": {
             "FEW": {
               "text": "FEW {convective} {altitude}FT ",
-              "voice": "few {convective}, {altitude},"
+              "voice": "few {convective}, {altitude} feet,"
             },
             "SCT": {
               "text": "SCT {convective} {altitude}FT ",
-              "voice": "scattered {convective}, {altitude},"
+              "voice": "scattered {convective}, {altitude} feet,"
             },
             "BKN": {
               "text": "BKN {convective} {altitude}FT ",
-              "voice": "broken {convective}, {altitude},"
+              "voice": "broken {convective}, {altitude} feet,"
             },
             "OVC": {
               "text": "OVC {convective} {altitude}FT ",
-              "voice": "overcast {convective}, {altitude},"
+              "voice": "overcast {convective}, {altitude} feet,"
             },
             "VV": {
               "text": "VV {altitude} FT ",
-              "voice": "vertical visibility, {altitude}"
+              "voice": "vertical visibility, {altitude} feet"
             },
             "NSC": {
               "text": "NSC",
@@ -15578,12 +15578,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -15618,7 +15618,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -17409,23 +17409,23 @@
           "types": {
             "FEW": {
               "text": "FEW {convective} {altitude}FT ",
-              "voice": "few {convective}, {altitude},"
+              "voice": "few {convective}, {altitude} feet,"
             },
             "SCT": {
               "text": "SCT {convective} {altitude}FT ",
-              "voice": "scattered {convective}, {altitude},"
+              "voice": "scattered {convective}, {altitude} feet,"
             },
             "BKN": {
               "text": "BKN {convective} {altitude}FT ",
-              "voice": "broken {convective}, {altitude},"
+              "voice": "broken {convective}, {altitude} feet,"
             },
             "OVC": {
               "text": "OVC {convective} {altitude}FT ",
-              "voice": "overcast {convective}, {altitude},"
+              "voice": "overcast {convective}, {altitude} feet,"
             },
             "VV": {
               "text": "VV {altitude} FT ",
-              "voice": "vertical visibility, {altitude}"
+              "voice": "vertical visibility, {altitude} feet"
             },
             "NSC": {
               "text": "NSC",
@@ -18189,12 +18189,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -18229,7 +18229,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -20020,23 +20020,23 @@
           "types": {
             "FEW": {
               "text": "FEW {convective} {altitude}FT ",
-              "voice": "few {convective}, {altitude},"
+              "voice": "few {convective}, {altitude} feet,"
             },
             "SCT": {
               "text": "SCT {convective} {altitude}FT ",
-              "voice": "scattered {convective}, {altitude},"
+              "voice": "scattered {convective}, {altitude} feet,"
             },
             "BKN": {
               "text": "BKN {convective} {altitude}FT ",
-              "voice": "broken {convective}, {altitude},"
+              "voice": "broken {convective}, {altitude} feet,"
             },
             "OVC": {
               "text": "OVC {convective} {altitude}FT ",
-              "voice": "overcast {convective}, {altitude},"
+              "voice": "overcast {convective}, {altitude} feet,"
             },
             "VV": {
               "text": "VV {altitude} FT ",
-              "voice": "vertical visibility, {altitude}"
+              "voice": "vertical visibility, {altitude} feet"
             },
             "NSC": {
               "text": "NSC",
@@ -20723,12 +20723,12 @@
           "formatRules": [
             {
               "fromMeters": 0,
-              "text": "{raw}",
+              "text": "{m}M",
               "voice": "{m} meters"
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km}KM",
               "voice": "{km} kilometers"
             },
             {
@@ -20763,7 +20763,7 @@
             "7/8SM": "seven eighths."
           },
           "template": {
-            "text": "VIS {visibility}M",
+            "text": "VIS {visibility}",
             "voice": "VISIBILITY {visibility}"
           }
         },
@@ -22554,23 +22554,23 @@
           "types": {
             "FEW": {
               "text": "FEW {convective} {altitude}FT ",
-              "voice": "few {convective}, {altitude},"
+              "voice": "few {convective}, {altitude} feet,"
             },
             "SCT": {
               "text": "SCT {convective} {altitude}FT ",
-              "voice": "scattered {convective}, {altitude},"
+              "voice": "scattered {convective}, {altitude} feet,"
             },
             "BKN": {
               "text": "BKN {convective} {altitude}FT ",
-              "voice": "broken {convective}, {altitude},"
+              "voice": "broken {convective}, {altitude} feet,"
             },
             "OVC": {
               "text": "OVC {convective} {altitude}FT ",
-              "voice": "overcast {convective}, {altitude},"
+              "voice": "overcast {convective}, {altitude} feet,"
             },
             "VV": {
               "text": "VV {altitude} FT ",
-              "voice": "vertical visibility, {altitude}"
+              "voice": "vertical visibility, {altitude} feet"
             },
             "NSC": {
               "text": "NSC",
