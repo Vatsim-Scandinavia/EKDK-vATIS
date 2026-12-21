@@ -2,7 +2,7 @@
   "name": "EKDK",
   "id": "b88713b8-59ea-40cc-8e3d-1bd6e942b6c5",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKDK.json",
-  "updateSerial": 2026121602,
+  "updateSerial": 2026122101,
   "stations": [
     {
       "id": "d97dd234-2106-4a40-b78d-7e6cc812231b",
@@ -58,7 +58,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -2593,7 +2593,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -5140,7 +5140,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -7674,7 +7674,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -10224,7 +10224,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -12856,7 +12856,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -15492,7 +15492,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -18103,7 +18103,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
@@ -20637,7 +20637,7 @@
           },
           "variableDirection": {
             "template": {
-              "text": "DIR {wind_vmin}V{wind_vmax}",
+              "text": "DIR {wind_vmin} V {wind_vmax}",
               "voice": "VARIABLE BETWEEN {wind_vmin} AND {wind_vmax} DEGREES."
             }
           },
