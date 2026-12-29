@@ -2,7 +2,7 @@
   "name": "EKCH",
   "id": "7119edbb-55b3-4feb-af26-0b93ec59a470",
   "updateUrl": "https://raw.githubusercontent.com/Vatsim-Scandinavia/EKDK-vATIS/refs/heads/main/vATIS_EKCH.json",
-  "updateSerial": 2026122101,
+  "updateSerial": 2026122901,
   "stations": [
     {
       "id": "ea844f5a-465b-4b4c-8c6b-9334cd537930",
@@ -40,19 +40,19 @@
           },
           "standardGust": {
             "template": {
-              "text": "{wind_dir} {wind_spd} KT MAX {wind_gust}",
+              "text": "{wind_dir} {wind_spd:#} KT MAX {wind_gust:#} KT",
               "voice": ". WIND. {wind_dir} DEGREES, {wind_spd} KNOTS, MAXIMUM {wind_gust} "
             }
           },
           "variable": {
             "template": {
-              "text": "VRB {wind_spd} KT",
+              "text": "VRB {wind_spd:#} KT",
               "voice": ". WIND VARIABLE AT {wind_spd} KNOTS"
             }
           },
           "variableGust": {
             "template": {
-              "text": "VRB {wind_spd} G {wind_gust} KT",
+              "text": "VRB {wind_spd:#} G {wind_gust:#} KT",
               "voice": ". WIND VARIABLE AT {wind_spd} KNOTS, MAX {wind_gust} KNOTS"
             }
           },
@@ -2671,19 +2671,19 @@
           },
           "standardGust": {
             "template": {
-              "text": "{wind_dir} {wind_spd} KT MAX {wind_gust}",
+              "text": "{wind_dir} {wind_spd:#} KT MAX {wind_gust:#} KT",
               "voice": ". WIND. {wind_dir} DEGREES, {wind_spd} KNOTS, MAXIMUM {wind_gust} "
             }
           },
           "variable": {
             "template": {
-              "text": "VRB {wind_spd} KT",
+              "text": "VRB {wind_spd:#} KT",
               "voice": ". WIND VARIABLE AT {wind_spd} KNOTS"
             }
           },
           "variableGust": {
             "template": {
-              "text": "VRB {wind_spd} G {wind_gust} KT",
+              "text": "VRB {wind_spd:#} G {wind_gust:#} KT",
               "voice": ". WIND VARIABLE AT {wind_spd} KNOTS, MAX {wind_gust} KNOTS"
             }
           },
@@ -5276,19 +5276,19 @@
           },
           "standardGust": {
             "template": {
-              "text": "{wind_dir} {wind_spd} KT MAX {wind_gust}",
+              "text": "{wind_dir} {wind_spd:#} KT MAX {wind_gust:#} KT",
               "voice": ". WIND. {wind_dir} DEGREES, {wind_spd} KNOTS, MAXIMUM {wind_gust} "
             }
           },
           "variable": {
             "template": {
-              "text": "VRB {wind_spd} KT",
+              "text": "VRB {wind_spd:#} KT",
               "voice": ". WIND VARIABLE AT {wind_spd} KNOTS"
             }
           },
           "variableGust": {
             "template": {
-              "text": "VRB {wind_spd} G {wind_gust} KT",
+              "text": "VRB {wind_spd:#} G {wind_gust:#} KT",
               "voice": ". WIND VARIABLE AT {wind_spd} KNOTS, MAX {wind_gust} KNOTS"
             }
           },
